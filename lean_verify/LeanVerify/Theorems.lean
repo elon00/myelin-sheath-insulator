@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms myelin_sheath_insulator_reentrancy_blocked
+#print axioms myelin_sheath_insulator_underpaid_rejected
+#print axioms myelin_sheath_insulator_zero_owner_rejected
+#print axioms myelin_sheath_insulator_mint_preserves_cap
+#print axioms myelin_sheath_insulator_mint_conserves_supply_diff
+end LeanVerify
